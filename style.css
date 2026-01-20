@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --White: hsl(0, 0%, 100%);
+
+  --Stone-100: hsl(30, 54%, 90%);
+  --Stone-150: hsl(30, 18%, 87%);
+  --Stone-600: hsl(30, 10%, 34%);
+  --Stone-900: hsl(24, 5%, 18%);
+
+  --Brown-800: hsl(14, 45%, 36%);
+
+  --Rose-800: hsl(332, 51%, 32%);
+  --Rose-50: hsl(330, 100%, 98%);
+
+  --font-heading: "Young Serif";
+  --font-body: "Outfit";
+}
+body {
+  /* min-height: 100vh; */
+}
+.common-style,
+.section-desc {
+  font-family: var(--font-body);
+  font-size: 11px;
+  color: var(--Stone-600);
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+}
+.common-bold-style {
+  font-size: 10px;
+  color: var(--Stone-900);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.1px;
+  font-family: var(--font-body);
+}
+.section-title {
+  font-size: 18px;
+  font-family: var(--font-heading);
+  color: var(--Brown-800);
+}
+.image-section {
+  width: 100vw;
+  height: auto;
+}
+.image-section .image-box img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.hero {
+  width: 85%;
+  margin: 20px auto;
+}
+.hero-title {
+  font-size: 28px;
+  font-family: var(--font-heading);
+  color: var(--Stone-900);
+  margin-bottom: 15px;
+}
+.preparation-box {
+  width: 100%;
+  background-color: var(--Rose-50);
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+.preparation-title {
+  color: var(--Rose-800);
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+.preparation-items {
+  padding: 0 20px;
+}
+.preparation-item {
+  line-height: 1.2;
+  margin: 5px;
+}
+.preparation-item::marker {
+  color: var(--Rose-800);
+}
+.ingredients {
+  width: 90%;
+  margin: 0 auto;
+}
+.ingredients-box {
+  padding-left: 5px;
+}
+.ingredients-items {
+  padding: 10px 15px;
+}
+.ingredients-item {
+  margin: 5px;
+}
+.ingredients-item::marker {
+  color: var(--Brown-800);
+}
+.line-bar {
+  height: 1px;
+  width: 100%;
+  background-color: var(--Stone-150);
+}
+.instructions {
+  width: 90%;
+  margin: 15px auto;
+}
+.instructions-box {
+  padding-left: 5px;
+}
+.instructions-box::after {
+  content: "";
+  width: 100%;
+  height: 1px;
+  background-color: var(--Stone-100);
+  display: block;
+}
+.instructions-items {
+  padding: 10px 15px;
+}
+.instructions-item {
+  padding: 2px 0;
+}
+.instructions-item::marker {
+  color: var(--Brown-800);
+}
+.nutrition {
+  width: 90%;
+  margin: 10px auto;
+}
+.nutrition-box {
+  padding: 5px;
+  width: 100%;
+}
+.nutrition .section-desc {
+  margin: 10px 0;
+}
+.nutrition-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  border-bottom: 1px solid var(--Stone-100);
+  padding: 5px;
+}
+.nutrition-item:last-child {
+  border: none;
+}
+.nutrition-item div {
+  width: 50%;
+}
+.nutrition-item .common-style {
+  padding-left: 20px;
+}
+.nutrition-item .common-bold-style {
+  padding-left: 20px;
+  color: var(--Brown-800);
+}
+
+@media only screen and (min-width: 768px) {
+  body {
+    background-color: var(--Stone-100);
+  }
+  .recipe-card {
+    width: 80%;
+    padding: 50px;
+    display: flex;
+    background-color: var(--Stone-100);
+    margin: 0 auto;
+  }
+  .recipe-card-box {
+    width: 90%;
+    min-height: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+    background-color: var(--White);
+    padding: 20px 0;
+    border-radius: 10px;
+  }
+  .image-section {
+    width: 100%;
+    margin: 0 auto;
+  }
+  .image-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .image-section .image-box img {
+    width: 90%;
+    height: 100%;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 10px;
+  }
+}
